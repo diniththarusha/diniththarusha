@@ -104,6 +104,21 @@ A selection of projects demonstrating mobile development, full-stack engineering
   </tr>
 </table>
 
+## Project previews
+
+<p align="center">
+  <a href="https://github.com/diniththarusha/HabitTracker-Android-">
+    <img src="https://raw.githubusercontent.com/diniththarusha/HabitTracker-Android-/main/docs/images/home.webp" width="190" alt="Personal Wellness Assistant home screen" />
+  </a>
+  <a href="https://github.com/diniththarusha/Smart-Volunteer-Student-Support-System-MERN-">
+    <img src="https://github.com/user-attachments/assets/e0dd1c05-4b04-4562-a444-3def5ee0bbf4" width="190" alt="Academic Support and Volunteer Matching platform preview" />
+  </a>
+  <a href="https://github.com/diniththarusha/Smart-Campus-Operations-Hub">
+    <img src="https://github.com/user-attachments/assets/30271866-f4df-440e-ab88-21021c5874d7" width="190" alt="Smart Campus Operations Hub preview" />
+  </a>
+</p>
+<p align="center"><sub>Personal Wellness Assistant · Academic Support Platform · Smart Campus Operations Hub</sub></p>
+
 ## GitHub activity
 
 <p align="center">
