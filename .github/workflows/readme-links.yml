@@ -35,5 +35,5 @@ jobs:
           args: >-
             --no-progress
             --accept 200,206,403,429
-            --exclude 'https://(img.shields.io|capsule-render.vercel.app|komarev.com|github-profile-summary-cards.vercel.app|github-readme-stats.vercel.app|streak-stats.demolab.com|github-readme-activity-graph.vercel.app)/.*'
+            --exclude 'https://(www.linkedin.com|linkedin.com|img.shields.io|capsule-render.vercel.app|komarev.com|github-profile-summary-cards.vercel.app|github-readme-stats.vercel.app|streak-stats.demolab.com|github-readme-activity-graph.vercel.app)/.*'
             README.md
