@@ -82,7 +82,7 @@ An academic car-rental management application for browsing vehicles, managing bo
 ## 📈 GitHub Overview
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=diniththarusha&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=diniththarusha&theme=github_dark" alt="GitHub statistics" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diniththarusha&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
