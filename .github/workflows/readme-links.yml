@@ -1,0 +1,40 @@
+name: README link check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/readme-links.yml"
+  pull_request:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/readme-links.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: readme-links-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check-links:
+    name: Check README links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate README links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --accept 200,206,403,429
+            --exclude-mail
+            --exclude 'https://(img\\.shields\\.io|capsule-render\\.vercel\\.app|komarev\\.com|github-profile-summary-cards\\.vercel\\.app|github-readme-stats\\.vercel\\.app|streak-stats\\.demolab\\.com|github-readme-activity-graph\\.vercel\\.app)/.*'
+            README.md
